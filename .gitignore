@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+models/
+state/current_script.json
+state/published_log.json
+state/work/
+output/
+*.mp4
+*.wav
+*.mp3
+.DS_Store
